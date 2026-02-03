@@ -1,0 +1,133 @@
+/* ---------- GLOBAL RESET ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", "Segoe UI", sans-serif;
+}
+
+/* ---------- BODY ---------- */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #222;
+}
+
+/* ---------- MAIN CONTAINER ---------- */
+.container-custom {
+  width: 90%;
+  max-width: 720px;
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(18px);
+  border-radius: 22px;
+  padding: 30px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+}
+
+/* ---------- SEARCH BAR ---------- */
+input.form-control {
+  background: rgba(255, 255, 255, 0.8);
+  border: none;
+  border-radius: 14px;
+  color: #333;
+  padding: 15px;
+  font-size: 16px;
+}
+
+input.form-control::placeholder {
+  color: #666;
+}
+
+input.form-control:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.5);
+}
+
+/* ---------- BUTTON ---------- */
+button.btn {
+  height: 100%;
+  border-radius: 14px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #667eea, #5a67d8);
+  border: none;
+  color: #fff;
+  padding: 0 22px;
+  transition: all 0.25s ease;
+}
+
+button.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(102, 126, 234, 0.45);
+}
+
+/* ---------- WEATHER CARD ---------- */
+#ref {
+  margin-top: 35px;
+}
+
+.weather-card {
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 20px;
+  padding: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  animation: slideUp 0.6s ease;
+}
+
+/* ---------- TEXT ---------- */
+.weather-info h1 {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.weather-info h2 {
+  font-size: 52px;
+  font-weight: 700;
+  color: #5a67d8;
+}
+
+/* ---------- ICON ---------- */
+.weather-icon img {
+  width: 110px;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* ---------- ANIMATIONS ---------- */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* ---------- MOBILE ---------- */
+@media (max-width: 576px) {
+  .weather-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 22px;
+  }
+
+  .weather-info h2 {
+    font-size: 44px;
+  }
+}
